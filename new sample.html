@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <h2>TELANGANA STATE ROAD TRANSPORT CORPORATION</h2>
+     <h3>GENERAL BUS PASS APPLICATION</h3>
+        <fieldset><legend>Applicant Details</legend><form action="/submit" method="get" >
+            <label for="name">Name*</label>
+            <input type="text" id="" name="name" required>
+
+            <label>Father Name*</label>
+            <input type="text" id="" required >
+            <br><br>
+            <label for="">Date of Birth*</label>
+            <input type="date" id="" name="" required>
+            <label for="Gender">Gender*</label>
+            <label for="Gender">Male</label>
+            <input type="radio" id="Gender" name="Gender">
+            <label  for="Gender">Female</label>
+            <input type="radio" id="Gender" name="Gender">
+            <br><br>
+            <label for="years">Age:</label>
+        <input type="number" id="years" name="years" placeholder="Years" min="0">
+        <input type="number" id="months" name="months" placeholder="Months" min="0" max="11">
+        <input type="number" id="days" name="days" placeholder="Days" min="0" max="30">
+        <label>Aadhaar No*</label>
+        <input type="tel" id="" name="" pattern="[0-9]{11}" minlength="11" maxlength="11" required>
+        <br><br>
+        <label>Whatsapp No*</label>
+        <input type="tel" id="" name="" pattern="[0-9]{10}" minlength="10" maxlength="10">
+        <label>Email*</label>
+        <input type="email" id="" name="" placeholder="Email">
+        <br><br>
+        <label>photo*</label>
+        <input type="file" id="" name="" >
+        </form>
+        </fieldset>
+        <br><br><br><br>
+        <fieldset><legend>Residential Address Details</legend>
+        <form action="" method="get" >
+            <label>Applicant Address*</label>
+            <textarea minlength="10" maxlength="15" ></textarea>
+            <label for="District">District*</label>
+            <select id="District" name="District">
+                <option value="">------section-----</option>
+                <option value="kakinada" name="">kakinada</option>
+                <option value="east Godavari">east Godavari</option>
+                <option value="west Godavari">west Godavari</option>
+                <option  value="tirupati">tirupati</option>
+            </select>
+            <br><br>
+            <label for="mandal">Mandal*</label>
+            <select id="mandal" name="mandal">
+                <option value="" >-----mandal-----</option>
+                <option value="kakinada-rural">Kakinada Rural</option>
+                <option value="kakinada-urban">Kakinada Urban</option>
+                <option value="samalkota">Samalkota</option>
+                <option value="peddapuram">Peddapuram</option>
+            </select>
+            <label for="">Village*</label>
+            <input type="text" id="" name="" pattern="[A-Z][a-z]" maxlength="20" >
+            <br><br>
+            <label for="">Pincode*</label>
+            <input type="tel" id="" name="" pattern="[0-9]{6}" default="000000">
+        </form></fieldset>
+        <br><br><br>
+        <fieldset><legend>pass Type Details</legend>
+        <label for="city">City*</label>
+        <select>
+            <option value="Hyderbad">Hyderbad</option>
+            <option value="kakinada">kakinada</option>
+        </select> 
+        <br><br>
+        <label for="passtype">pass type*</label>
+        <select>
+            <option value="Student">Student</option>
+            <option value="GENERAL">GENERAL</option>
+        </select>
+    </fieldset>
+    <br><br>
+  <!-- Captcha -->
+        <div class="captcha">
+            <span class="captcha-box">sbX086</span>
+            <input type="text" placeholder="Enter Captcha">
+        </div>
+        <br><br>
+        </div>
+
+        <!-- Submit -->
+        <input type="submit" class="submit-btn" value="Submit">
+    </div>
+
+</body>
+</html>

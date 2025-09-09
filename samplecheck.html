@@ -1,0 +1,210 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>TSRTC General Bus Pass Application</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #ffffff;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            width: 90%;
+            max-width: 900px;
+            margin: 20px auto;
+            background: #fff;
+            border: 1px solid #ccc;
+            padding: 10px;
+        }
+        h2 {
+            text-align: center;
+            background: #f0f0f0;
+            padding: 10px;
+            color: #000080;
+            margin-bottom: 5px;
+        }
+        h3 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .section-title {
+            background: #007acc;
+            color: white;
+            padding: 8px;
+            font-weight: bold;
+            font-size: 14px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 15px;
+        }
+        td {
+            padding: 8px;
+            font-size: 14px;
+        }
+        input[type="text"], input[type="email"], input[type="date"], select, textarea {
+            width: 95%;
+            padding: 5px;
+            border: 1px solid #ccc;
+            border-radius: 3px;
+            font-size: 14px;
+        }
+        textarea {
+            height: 40px;
+            resize: none;
+        }
+        input[type="file"] {
+            font-size: 14px;
+        }
+        .submit-btn {
+            background: #ff4081;
+            color: white;
+            border: none;
+            padding: 10px 30px;
+            font-size: 16px;
+            border-radius: 3px;
+            cursor: pointer;
+            display: block;
+            margin: 20px auto;
+        }
+        .captcha {
+            text-align: center;
+            font-weight: bold;
+            font-size: 18px;
+            margin-top: 10px;
+        }
+        .captcha-box {
+            background: #d32f2f;
+            color: white;
+            padding: 5px 15px;
+            font-size: 18px;
+            font-weight: bold;
+            display: inline-block;
+            margin-right: 10px;
+        }
+        .captcha input {
+            padding: 5px;
+            width: 150px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>TELANGANA STATE ROAD TRANSPORT CORPORATION</h2>
+        <h3>GENERAL BUS PASS APPLICATION</h3>
+
+        <!-- Applicant Details -->
+        <div class="section-title">Applicant Details</div>
+        <table>
+            <tr>
+                <td>Name *</td>
+                <td><input type="text" maxlength="20" required></td>
+                <td>Father's / Guardian's Name *</td>
+                <td><input type="text" required></td>
+            </tr>
+            <tr>
+                <td>Date of Birth *</td>
+                <td><input type="date" required></td>
+                <td>Gender *</td>
+                <td>
+                    <input type="radio" name="gender" value="Male"> Male
+                    <input type="radio" name="gender" value="Female"> Female
+                </td>
+            </tr>
+            <tr>
+                <td>WhatsApp No *</td>
+                <td><input type="text" required></td>
+                <td>Aadhaar No</td>
+                <td><input type="text"></td>
+            </tr>
+            <tr>
+                <td>Email Id *</td>
+                <td><input type="email" required></td>
+                <td>Photo</td>
+                <td><input type="file"></td>
+            </tr>
+        </table>
+
+        <!-- Residential Address -->
+        <div class="section-title">Residential Address Details</div>
+        <table>
+            <tr>
+                <td>Applicant's Address *</td>
+                <td><textarea maxlength="20" required></textarea></td>
+                <td>District</td>
+                <td><input type="text" value="HYDERABAD"></td>
+            </tr>
+            <tr>
+                <td>Mandal *</td>
+                <td><input type="text" value="HYDERABAD"></td>
+                <td>Village</td>
+                <td><input type="text" value="HYDERABAD"></td>
+            </tr>
+            <tr>
+                <td>Pincode</td>
+                <td><input type="text"></td>
+            </tr>
+        </table>
+
+        <!-- Pass Type -->
+        <div class="section-title">Pass Type Details</div>
+        <table>
+            <tr>
+                <td>City</td>
+                <td><select><option>Hyderabad</option></select></td>
+                <td>Pass Type *</td>
+                <td>
+                    <select required>
+                        <option>--Select--</option>
+                        <option>General</option>
+                        <option>Student</option>
+                    </select>
+                </td>
+            </tr>
+        </table>
+
+        <!-- Payment Mode -->
+        <div class="section-title">Mode of Payment & Pass Collection</div>
+        <table>
+            <tr>
+                <td>Payment Mode *</td>
+                <td>
+                    <select>
+                        <option>Select Payment Mode</option>
+                        <option>Online</option>
+                        <option>Offline</option>
+                    </select>
+                </td>
+                <td>Pass Delivery Mode *</td>
+                <td>
+                    <select>
+                        <option>Select Pass Delivery Mode</option>
+                        <option>Courier</option>
+                        <option>Pickup</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td>Center at which you want to Collect Pass *</td>
+                <td colspan="3">
+                    <select>
+                        <option>--Select--</option>
+                        <option>Hyderabad</option>
+                    </select>
+                </td>
+            </tr>
+        </table>
+
+        <!-- Captcha -->
+        <div class="captcha">
+            <span class="captcha-box">sbX086</span>
+            <input type="text" placeholder="Enter Captcha">
+        </div>
+
+        <!-- Submit -->
+        <input type="submit" class="submit-btn" value="Submit">
+    </div>
+</body>
+</html>
